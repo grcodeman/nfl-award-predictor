@@ -1,5 +1,12 @@
 {
-  "latest_picks": null,
-  "picks": {},
+  "latest_picks": {
+    "season": 2026,
+    "week": 13
+  },
+  "picks": {
+    "2026": [
+      13
+    ]
+  },
   "results": {}
 }

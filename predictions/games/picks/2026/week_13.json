@@ -1,0 +1,310 @@
+{
+  "kind": "live",
+  "season": 2026,
+  "week": 13,
+  "label": "Week 13",
+  "written_at": "2026-12-02T08:17:40Z",
+  "first_kickoff": "2026-12-04T01:15:00Z",
+  "champion": {
+    "model": "games-elo",
+    "version": 1
+  },
+  "games": [
+    {
+      "game_id": "2026_13_KC_LA",
+      "kickoff": "2026-12-04T01:15:00Z",
+      "away": "KC",
+      "home": "LA",
+      "neutral": false,
+      "market_spread": -2.5,
+      "away_qb": "Patrick Mahomes",
+      "home_qb": "Matthew Stafford"
+    },
+    {
+      "game_id": "2026_13_CIN_CLE",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "away": "CIN",
+      "home": "CLE",
+      "neutral": false,
+      "market_spread": -6.5,
+      "away_qb": "Joe Burrow",
+      "home_qb": "Shedeur Sanders"
+    },
+    {
+      "game_id": "2026_13_DET_ATL",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "away": "DET",
+      "home": "ATL",
+      "neutral": false,
+      "market_spread": -5.5,
+      "away_qb": "Jared Goff",
+      "home_qb": "Michael Penix Jr."
+    },
+    {
+      "game_id": "2026_13_GB_NO",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "away": "GB",
+      "home": "NO",
+      "neutral": false,
+      "market_spread": -6.5,
+      "away_qb": "Jordan Love",
+      "home_qb": "Spencer Rattler"
+    },
+    {
+      "game_id": "2026_13_JAX_CHI",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "away": "JAX",
+      "home": "CHI",
+      "neutral": false,
+      "market_spread": 3.5,
+      "away_qb": "Trevor Lawrence",
+      "home_qb": "Caleb Williams"
+    },
+    {
+      "game_id": "2026_13_LAC_TB",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "away": "LAC",
+      "home": "TB",
+      "neutral": false,
+      "market_spread": 7.0,
+      "away_qb": "DJ Uiagalelei",
+      "home_qb": "Baker Mayfield"
+    },
+    {
+      "game_id": "2026_13_SF_NYG",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "away": "SF",
+      "home": "NYG",
+      "neutral": false,
+      "market_spread": -6.5,
+      "away_qb": "Brock Purdy",
+      "home_qb": "J.J. McCarthy"
+    },
+    {
+      "game_id": "2026_13_WAS_TEN",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "away": "WAS",
+      "home": "TEN",
+      "neutral": false,
+      "market_spread": -4.5,
+      "away_qb": "Jayden Daniels",
+      "home_qb": "Cam Ward"
+    },
+    {
+      "game_id": "2026_13_MIA_DEN",
+      "kickoff": "2026-12-06T21:05:00Z",
+      "away": "MIA",
+      "home": "DEN",
+      "neutral": false,
+      "market_spread": 16.5,
+      "away_qb": "Kyle McCord",
+      "home_qb": "Bo Nix"
+    },
+    {
+      "game_id": "2026_13_PHI_ARI",
+      "kickoff": "2026-12-06T21:05:00Z",
+      "away": "PHI",
+      "home": "ARI",
+      "neutral": false,
+      "market_spread": -4.5,
+      "away_qb": "Joe Milton III",
+      "home_qb": "Carson Beck"
+    },
+    {
+      "game_id": "2026_13_BUF_NE",
+      "kickoff": "2026-12-06T21:25:00Z",
+      "away": "BUF",
+      "home": "NE",
+      "neutral": false,
+      "market_spread": -9.5,
+      "away_qb": "Josh Allen",
+      "home_qb": "Tommy DeVito"
+    },
+    {
+      "game_id": "2026_13_CAR_MIN",
+      "kickoff": "2026-12-06T21:25:00Z",
+      "away": "CAR",
+      "home": "MIN",
+      "neutral": false,
+      "market_spread": 6.5,
+      "away_qb": "Bryce Young",
+      "home_qb": "Kirk Cousins"
+    },
+    {
+      "game_id": "2026_13_HOU_PIT",
+      "kickoff": "2026-12-07T01:20:00Z",
+      "away": "HOU",
+      "home": "PIT",
+      "neutral": false,
+      "market_spread": -2.5,
+      "away_qb": "C.J. Stroud",
+      "home_qb": "Mason Rudolph"
+    },
+    {
+      "game_id": "2026_13_DAL_SEA",
+      "kickoff": "2026-12-08T01:15:00Z",
+      "away": "DAL",
+      "home": "SEA",
+      "neutral": false,
+      "market_spread": 6.5,
+      "away_qb": "Dak Prescott",
+      "home_qb": "Sam Darnold"
+    }
+  ],
+  "picks": [
+    {
+      "game_id": "2026_13_KC_LA",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.6328,
+      "home_margin": 3.8,
+      "inputs": {
+        "home_elo": 1625,
+        "away_elo": 1585
+      }
+    },
+    {
+      "game_id": "2026_13_CIN_CLE",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.3593,
+      "home_margin": -4.0,
+      "inputs": {
+        "home_elo": 1448,
+        "away_elo": 1603
+      }
+    },
+    {
+      "game_id": "2026_13_DET_ATL",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.3053,
+      "home_margin": -5.7,
+      "inputs": {
+        "home_elo": 1408,
+        "away_elo": 1606
+      }
+    },
+    {
+      "game_id": "2026_13_GB_NO",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.3988,
+      "home_margin": -2.9,
+      "inputs": {
+        "home_elo": 1394,
+        "away_elo": 1520
+      }
+    },
+    {
+      "game_id": "2026_13_JAX_CHI",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.6114,
+      "home_margin": 3.1,
+      "inputs": {
+        "home_elo": 1647,
+        "away_elo": 1623
+      }
+    },
+    {
+      "game_id": "2026_13_LAC_TB",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.7062,
+      "home_margin": 6.1,
+      "inputs": {
+        "home_elo": 1443,
+        "away_elo": 1345
+      }
+    },
+    {
+      "game_id": "2026_13_SF_NYG",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.3449,
+      "home_margin": -4.5,
+      "inputs": {
+        "home_elo": 1510,
+        "away_elo": 1676
+      }
+    },
+    {
+      "game_id": "2026_13_WAS_TEN",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.3221,
+      "home_margin": -5.2,
+      "inputs": {
+        "home_elo": 1296,
+        "away_elo": 1480
+      }
+    },
+    {
+      "game_id": "2026_13_MIA_DEN",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.8698,
+      "home_margin": 13.2,
+      "inputs": {
+        "home_elo": 1600,
+        "away_elo": 1325
+      }
+    },
+    {
+      "game_id": "2026_13_PHI_ARI",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.4782,
+      "home_margin": -0.6,
+      "inputs": {
+        "home_elo": 1344,
+        "away_elo": 1414
+      }
+    },
+    {
+      "game_id": "2026_13_BUF_NE",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.3643,
+      "home_margin": -3.9,
+      "inputs": {
+        "home_elo": 1546,
+        "away_elo": 1698
+      }
+    },
+    {
+      "game_id": "2026_13_CAR_MIN",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.71,
+      "home_margin": 6.2,
+      "inputs": {
+        "home_elo": 1593,
+        "away_elo": 1492
+      }
+    },
+    {
+      "game_id": "2026_13_HOU_PIT",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.6183,
+      "home_margin": 3.4,
+      "inputs": {
+        "home_elo": 1565,
+        "away_elo": 1536
+      }
+    },
+    {
+      "game_id": "2026_13_DAL_SEA",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.7726,
+      "home_margin": 8.5,
+      "inputs": {
+        "home_elo": 1616,
+        "away_elo": 1458
+      }
+    }
+  ]
+}
