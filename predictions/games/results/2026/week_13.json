@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 13,
   "label": "Week 13",
-  "graded_at": "2026-12-08T00:04:32Z",
-  "complete": false,
+  "graded_at": "2026-12-08T22:06:25Z",
+  "complete": true,
   "games": [
     {
       "game_id": "2026_13_KC_LA",
@@ -82,35 +82,41 @@
       "away_score": 10,
       "home_score": 13,
       "closing_spread": -2.5
+    },
+    {
+      "game_id": "2026_13_DAL_SEA",
+      "away_score": 10,
+      "home_score": 36,
+      "closing_spread": 5.5
     }
   ],
   "scores": [
     {
       "scorer": "games-elo",
       "version": 1,
-      "games": 13,
-      "correct": 8.0,
-      "log_loss": 0.6157,
-      "brier": 0.2156,
-      "margin_error": 8.55
+      "games": 14,
+      "correct": 9.0,
+      "log_loss": 0.5902,
+      "brier": 0.2038,
+      "margin_error": 9.19
     },
     {
       "scorer": "market",
       "version": null,
-      "games": 13,
-      "correct": 8.0,
-      "log_loss": 0.6551,
-      "brier": 0.2329,
-      "margin_error": 8.54
+      "games": 14,
+      "correct": 9.0,
+      "log_loss": 0.6353,
+      "brier": 0.2234,
+      "margin_error": 9.32
     },
     {
       "scorer": "closing",
       "version": null,
-      "games": 13,
-      "correct": 7.0,
-      "log_loss": 0.6577,
-      "brier": 0.2352,
-      "margin_error": 8.65
+      "games": 14,
+      "correct": 8.0,
+      "log_loss": 0.6406,
+      "brier": 0.2268,
+      "margin_error": 9.5
     }
   ]
 }
