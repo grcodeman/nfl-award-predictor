@@ -1,10 +1,80 @@
 {
   "kind": "live",
-  "updated_at": "2026-11-26T04:56:08Z",
+  "updated_at": "2026-12-08T00:04:32Z",
   "champion": {
     "model": "games-elo",
     "version": 1
   },
   "backtest": "games/backtest/games-elo-1.json",
-  "seasons": {}
+  "seasons": {
+    "2026": {
+      "weeks": [
+        {
+          "week": 13,
+          "label": "Week 13",
+          "complete": false
+        }
+      ],
+      "totals": [
+        {
+          "scorer": "games-elo",
+          "version": 1,
+          "games": 13,
+          "correct": 8.0,
+          "log_loss": 0.6157,
+          "brier": 0.2156,
+          "margin_error": 8.55
+        },
+        {
+          "scorer": "closing",
+          "version": null,
+          "games": 13,
+          "correct": 7.0,
+          "log_loss": 0.6577,
+          "brier": 0.2352,
+          "margin_error": 8.65
+        },
+        {
+          "scorer": "market",
+          "version": null,
+          "games": 13,
+          "correct": 8.0,
+          "log_loss": 0.6551,
+          "brier": 0.2329,
+          "margin_error": 8.54
+        }
+      ],
+      "by_week": {
+        "13": [
+          {
+            "scorer": "games-elo",
+            "version": 1,
+            "games": 13,
+            "correct": 8.0,
+            "log_loss": 0.6157,
+            "brier": 0.2156,
+            "margin_error": 8.55
+          },
+          {
+            "scorer": "market",
+            "version": null,
+            "games": 13,
+            "correct": 8.0,
+            "log_loss": 0.6551,
+            "brier": 0.2329,
+            "margin_error": 8.54
+          },
+          {
+            "scorer": "closing",
+            "version": null,
+            "games": 13,
+            "correct": 7.0,
+            "log_loss": 0.6577,
+            "brier": 0.2352,
+            "margin_error": 8.65
+          }
+        ]
+      }
+    }
+  }
 }
