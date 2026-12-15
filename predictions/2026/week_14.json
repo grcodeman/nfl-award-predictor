@@ -1,0 +1,1399 @@
+{
+  "season": 2026,
+  "through_week": 14,
+  "generated_at": "2026-12-15T07:59:33Z",
+  "models": {
+    "mvp": 1,
+    "opoy": 1,
+    "oroy": 1,
+    "dpoy": 1,
+    "droy": 1,
+    "cpoy": 1,
+    "coty": 1
+  },
+  "backfill": false,
+  "awards": {
+    "mvp": [
+      {
+        "rank": 1,
+        "prev_rank": 1,
+        "player_id": "00-0037834",
+        "player": "Brock Purdy",
+        "position": "QB",
+        "team": "SF",
+        "team_record": "12-1",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xs2fyj1sqdgwvt9ihbri",
+        "share": 0.644,
+        "prev_share": 0.632,
+        "stats": {
+          "games": 12,
+          "yards": 3409,
+          "tds": 31,
+          "turnovers": 5,
+          "epa": 136.7
+        }
+      },
+      {
+        "rank": 2,
+        "prev_rank": 2,
+        "player_id": "00-0036442",
+        "player": "Joe Burrow",
+        "position": "QB",
+        "team": "CIN",
+        "team_record": "9-4",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gnnvcgui1cijybukk2w7",
+        "share": 0.133,
+        "prev_share": 0.176,
+        "stats": {
+          "games": 13,
+          "yards": 3898,
+          "tds": 35,
+          "turnovers": 9,
+          "epa": 91.7
+        }
+      },
+      {
+        "rank": 3,
+        "prev_rank": 7,
+        "player_id": "00-0038543",
+        "player": "Jaxon Smith-Njigba",
+        "position": "WR",
+        "team": "SEA",
+        "team_record": "8-5",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yx1xjrupbqdknnjaq4a6",
+        "share": 0.078,
+        "prev_share": 0.019,
+        "stats": {
+          "games": 13,
+          "yards": 1591,
+          "tds": 14,
+          "turnovers": 0,
+          "epa": 83.6
+        }
+      },
+      {
+        "rank": 4,
+        "prev_rank": 5,
+        "player_id": "00-0033106",
+        "player": "Jared Goff",
+        "position": "QB",
+        "team": "DET",
+        "team_record": "10-3",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
+        "share": 0.037,
+        "prev_share": 0.029,
+        "stats": {
+          "games": 13,
+          "yards": 3635,
+          "tds": 26,
+          "turnovers": 6,
+          "epa": 74.3
+        }
+      },
+      {
+        "rank": 5,
+        "prev_rank": 8,
+        "player_id": "00-0034857",
+        "player": "Josh Allen",
+        "position": "QB",
+        "team": "BUF",
+        "team_record": "11-2",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ynrhq9iv30ysjpwmrfdv",
+        "share": 0.03,
+        "prev_share": 0.015,
+        "stats": {
+          "games": 13,
+          "yards": 3534,
+          "tds": 32,
+          "turnovers": 14,
+          "epa": 87.0
+        }
+      },
+      {
+        "rank": 6,
+        "prev_rank": 14,
+        "player_id": "00-0036555",
+        "player": "Chuba Hubbard",
+        "position": "RB",
+        "team": "CAR",
+        "team_record": "7-6",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rzsvnt0pxsaize2ndhxm",
+        "share": 0.016,
+        "prev_share": 0.003,
+        "stats": {
+          "games": 13,
+          "yards": 1585,
+          "tds": 17,
+          "turnovers": 0,
+          "epa": 54.4
+        }
+      },
+      {
+        "rank": 7,
+        "prev_rank": 4,
+        "player_id": "00-0039139",
+        "player": "Jahmyr Gibbs",
+        "position": "RB",
+        "team": "DET",
+        "team_record": "10-3",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
+        "share": 0.014,
+        "prev_share": 0.034,
+        "stats": {
+          "games": 12,
+          "yards": 1879,
+          "tds": 19,
+          "turnovers": 2,
+          "epa": 31.9
+        }
+      },
+      {
+        "rank": 8,
+        "prev_rank": 6,
+        "player_id": "00-0033280",
+        "player": "Christian McCaffrey",
+        "position": "RB",
+        "team": "SF",
+        "team_record": "12-1",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/st82s2ytyzanatcmkqck",
+        "share": 0.013,
+        "prev_share": 0.021,
+        "stats": {
+          "games": 13,
+          "yards": 1337,
+          "tds": 16,
+          "turnovers": 1,
+          "epa": 36.6
+        }
+      },
+      {
+        "rank": 9,
+        "prev_rank": 3,
+        "player_id": "00-0033873",
+        "player": "Patrick Mahomes",
+        "position": "QB",
+        "team": "KC",
+        "team_record": "9-4",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wdckwtob1lybvkmxnf7p",
+        "share": 0.011,
+        "prev_share": 0.036,
+        "stats": {
+          "games": 13,
+          "yards": 3591,
+          "tds": 25,
+          "turnovers": 10,
+          "epa": 74.4
+        }
+      },
+      {
+        "rank": 10,
+        "prev_rank": 12,
+        "player_id": "00-0036264",
+        "player": "Jordan Love",
+        "position": "QB",
+        "team": "GB",
+        "team_record": "7-6",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thz8stjkbjwddxqnozi5",
+        "share": 0.004,
+        "prev_share": 0.003,
+        "stats": {
+          "games": 13,
+          "yards": 3692,
+          "tds": 30,
+          "turnovers": 11,
+          "epa": 66.8
+        }
+      }
+    ],
+    "opoy": [
+      {
+        "rank": 1,
+        "prev_rank": 2,
+        "player_id": "00-0038543",
+        "player": "Jaxon Smith-Njigba",
+        "position": "WR",
+        "team": "SEA",
+        "team_record": "8-5",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yx1xjrupbqdknnjaq4a6",
+        "share": 0.546,
+        "prev_share": 0.146,
+        "stats": {
+          "games": 13,
+          "yards": 1591,
+          "tds": 14,
+          "turnovers": 0,
+          "epa": 83.6
+        }
+      },
+      {
+        "rank": 2,
+        "prev_rank": 1,
+        "player_id": "00-0039139",
+        "player": "Jahmyr Gibbs",
+        "position": "RB",
+        "team": "DET",
+        "team_record": "10-3",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cursejnmmp1i9hnxihkj",
+        "share": 0.362,
+        "prev_share": 0.799,
+        "stats": {
+          "games": 12,
+          "yards": 1879,
+          "tds": 19,
+          "turnovers": 2,
+          "epa": 31.9
+        }
+      },
+      {
+        "rank": 3,
+        "prev_rank": 7,
+        "player_id": "00-0036555",
+        "player": "Chuba Hubbard",
+        "position": "RB",
+        "team": "CAR",
+        "team_record": "7-6",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rzsvnt0pxsaize2ndhxm",
+        "share": 0.031,
+        "prev_share": 0.004,
+        "stats": {
+          "games": 13,
+          "yards": 1585,
+          "tds": 17,
+          "turnovers": 0,
+          "epa": 54.4
+        }
+      },
+      {
+        "rank": 4,
+        "prev_rank": 3,
+        "player_id": "00-0036442",
+        "player": "Joe Burrow",
+        "position": "QB",
+        "team": "CIN",
+        "team_record": "9-4",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gnnvcgui1cijybukk2w7",
+        "share": 0.015,
+        "prev_share": 0.016,
+        "stats": {
+          "games": 13,
+          "yards": 3898,
+          "tds": 35,
+          "turnovers": 9,
+          "epa": 91.7
+        }
+      },
+      {
+        "rank": 5,
+        "prev_rank": 6,
+        "player_id": "00-0037248",
+        "player": "James Cook",
+        "position": "RB",
+        "team": "BUF",
+        "team_record": "11-2",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/anjbznqb9i21wzcgrtbs",
+        "share": 0.011,
+        "prev_share": 0.005,
+        "stats": {
+          "games": 13,
+          "yards": 1478,
+          "tds": 14,
+          "turnovers": 2,
+          "epa": 26.3
+        }
+      },
+      {
+        "rank": 6,
+        "prev_rank": 4,
+        "player_id": "00-0033280",
+        "player": "Christian McCaffrey",
+        "position": "RB",
+        "team": "SF",
+        "team_record": "12-1",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/st82s2ytyzanatcmkqck",
+        "share": 0.009,
+        "prev_share": 0.008,
+        "stats": {
+          "games": 13,
+          "yards": 1337,
+          "tds": 16,
+          "turnovers": 1,
+          "epa": 36.6
+        }
+      },
+      {
+        "rank": 7,
+        "prev_rank": 5,
+        "player_id": "00-0037834",
+        "player": "Brock Purdy",
+        "position": "QB",
+        "team": "SF",
+        "team_record": "12-1",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xs2fyj1sqdgwvt9ihbri",
+        "share": 0.008,
+        "prev_share": 0.007,
+        "stats": {
+          "games": 12,
+          "yards": 3409,
+          "tds": 31,
+          "turnovers": 5,
+          "epa": 136.7
+        }
+      },
+      {
+        "rank": 8,
+        "prev_rank": 8,
+        "player_id": "00-0034857",
+        "player": "Josh Allen",
+        "position": "QB",
+        "team": "BUF",
+        "team_record": "11-2",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ynrhq9iv30ysjpwmrfdv",
+        "share": 0.005,
+        "prev_share": 0.002,
+        "stats": {
+          "games": 13,
+          "yards": 3534,
+          "tds": 32,
+          "turnovers": 14,
+          "epa": 87.0
+        }
+      },
+      {
+        "rank": 9,
+        "prev_rank": 11,
+        "player_id": "00-0033106",
+        "player": "Jared Goff",
+        "position": "QB",
+        "team": "DET",
+        "team_record": "10-3",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaicbot8qhzrvddilbtp",
+        "share": 0.002,
+        "prev_share": 0.001,
+        "stats": {
+          "games": 13,
+          "yards": 3635,
+          "tds": 26,
+          "turnovers": 6,
+          "epa": 74.3
+        }
+      },
+      {
+        "rank": 10,
+        "prev_rank": 10,
+        "player_id": "00-0033873",
+        "player": "Patrick Mahomes",
+        "position": "QB",
+        "team": "KC",
+        "team_record": "9-4",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wdckwtob1lybvkmxnf7p",
+        "share": 0.002,
+        "prev_share": 0.002,
+        "stats": {
+          "games": 13,
+          "yards": 3591,
+          "tds": 25,
+          "turnovers": 10,
+          "epa": 74.4
+        }
+      }
+    ],
+    "oroy": [
+      {
+        "rank": 1,
+        "prev_rank": 1,
+        "player_id": "00-0041013",
+        "player": "Emmett Johnson",
+        "position": "RB",
+        "team": "KC",
+        "team_record": "9-4",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/avdz4njz1slqn7ktqcuq",
+        "share": 0.252,
+        "prev_share": 0.346,
+        "stats": {
+          "games": 13,
+          "yards": 792,
+          "tds": 6,
+          "turnovers": 0,
+          "epa": 21.1
+        }
+      },
+      {
+        "rank": 2,
+        "prev_rank": 3,
+        "player_id": "00-0041438",
+        "player": "Carnell Tate",
+        "position": "WR",
+        "team": "TEN",
+        "team_record": "2-11",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xlva68qwhtm0n36pwyad",
+        "share": 0.248,
+        "prev_share": 0.146,
+        "stats": {
+          "games": 11,
+          "yards": 911,
+          "tds": 4,
+          "turnovers": 2,
+          "epa": 31.7
+        }
+      },
+      {
+        "rank": 3,
+        "prev_rank": 2,
+        "player_id": "00-0041496",
+        "player": "Jonah Coleman",
+        "position": "RB",
+        "team": "DEN",
+        "team_record": "10-3",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qbauucaxakkhtxihuvmr",
+        "share": 0.167,
+        "prev_share": 0.165,
+        "stats": {
+          "games": 9,
+          "yards": 652,
+          "tds": 8,
+          "turnovers": 0,
+          "epa": 4.4
+        }
+      },
+      {
+        "rank": 4,
+        "prev_rank": 4,
+        "player_id": "00-0041547",
+        "player": "KC Concepcion",
+        "position": "WR",
+        "team": "CLE",
+        "team_record": "8-5",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/evzxqxsyr1m3ohchqcan",
+        "share": 0.095,
+        "prev_share": 0.086,
+        "stats": {
+          "games": 13,
+          "yards": 727,
+          "tds": 3,
+          "turnovers": 1,
+          "epa": 17.2
+        }
+      },
+      {
+        "rank": 5,
+        "prev_rank": 5,
+        "player_id": "00-0041037",
+        "player": "Denzel Boston",
+        "position": "WR",
+        "team": "CLE",
+        "team_record": "8-5",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gewglvesah4ng9bznotk",
+        "share": 0.037,
+        "prev_share": 0.051,
+        "stats": {
+          "games": 12,
+          "yards": 554,
+          "tds": 3,
+          "turnovers": 0,
+          "epa": 9.6
+        }
+      },
+      {
+        "rank": 6,
+        "prev_rank": 8,
+        "player_id": "00-0041052",
+        "player": "Kaelon Black",
+        "position": "RB",
+        "team": "SF",
+        "team_record": "12-1",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwgkzr1ysr32jc79zfnt",
+        "share": 0.027,
+        "prev_share": 0.019,
+        "stats": {
+          "games": 13,
+          "yards": 485,
+          "tds": 3,
+          "turnovers": 1,
+          "epa": -3.6
+        }
+      },
+      {
+        "rank": 7,
+        "prev_rank": 6,
+        "player_id": "00-0041042",
+        "player": "Malachi Fields",
+        "position": "WR",
+        "team": "NYG",
+        "team_record": "7-5-1",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tpls1aptxx9x8xaqvjtj",
+        "share": 0.025,
+        "prev_share": 0.044,
+        "stats": {
+          "games": 13,
+          "yards": 539,
+          "tds": 2,
+          "turnovers": 0,
+          "epa": 10.7
+        }
+      },
+      {
+        "rank": 8,
+        "prev_rank": 13,
+        "player_id": "00-0041048",
+        "player": "Ted Hurst III",
+        "position": "WR",
+        "team": "TB",
+        "team_record": "5-8",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mmf6qmo6a2evw4feupcm",
+        "share": 0.024,
+        "prev_share": 0.009,
+        "stats": {
+          "games": 12,
+          "yards": 382,
+          "tds": 5,
+          "turnovers": 0,
+          "epa": 16.6
+        }
+      },
+      {
+        "rank": 9,
+        "prev_rank": 11,
+        "player_id": "00-0041562",
+        "player": "Fernando Mendoza",
+        "position": "QB",
+        "team": "LV",
+        "team_record": "5-8",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/umygvel2pumkyvxt3jm9",
+        "share": 0.021,
+        "prev_share": 0.016,
+        "stats": {
+          "games": 5,
+          "yards": 919,
+          "tds": 5,
+          "turnovers": 1,
+          "epa": -8.6
+        }
+      },
+      {
+        "rank": 10,
+        "prev_rank": 9,
+        "player_id": "00-0041523",
+        "player": "Caleb Douglas",
+        "position": "WR",
+        "team": "MIA",
+        "team_record": "1-12",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/h0ds6lir4svszjcpc3hr",
+        "share": 0.02,
+        "prev_share": 0.017,
+        "stats": {
+          "games": 10,
+          "yards": 550,
+          "tds": 3,
+          "turnovers": 0,
+          "epa": 13.7
+        }
+      }
+    ],
+    "dpoy": [
+      {
+        "rank": 1,
+        "prev_rank": 4,
+        "player_id": "00-0038386",
+        "player": "Jalen Carter",
+        "position": "DT",
+        "team": "PHI",
+        "team_record": "4-9",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lzctlmzr184bc1mix5qs",
+        "share": 0.175,
+        "prev_share": 0.096,
+        "stats": {
+          "games": 13,
+          "sacks": 8.0,
+          "ints": 1,
+          "passes_defended": 5,
+          "tackles": 19,
+          "forced_fumbles": 6
+        }
+      },
+      {
+        "rank": 2,
+        "prev_rank": 1,
+        "player_id": "00-0037192",
+        "player": "George Karlaftis",
+        "position": "DE",
+        "team": "KC",
+        "team_record": "9-4",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/deudgtxl8ofjcz8zpzzi",
+        "share": 0.131,
+        "prev_share": 0.157,
+        "stats": {
+          "games": 13,
+          "sacks": 9.5,
+          "ints": 1,
+          "passes_defended": 12,
+          "tackles": 22,
+          "forced_fumbles": 2
+        }
+      },
+      {
+        "rank": 3,
+        "prev_rank": 3,
+        "player_id": "00-0036914",
+        "player": "Greg Rousseau",
+        "position": "LB",
+        "team": "BUF",
+        "team_record": "11-2",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cyhqf4lgtizbm9j7lged",
+        "share": 0.095,
+        "prev_share": 0.118,
+        "stats": {
+          "games": 12,
+          "sacks": 12.0,
+          "ints": 0,
+          "passes_defended": 8,
+          "tackles": 22,
+          "forced_fumbles": 3
+        }
+      },
+      {
+        "rank": 4,
+        "prev_rank": 2,
+        "player_id": "00-0037384",
+        "player": "Ja'Quan McMillian",
+        "position": "CB",
+        "team": "DEN",
+        "team_record": "10-3",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kpgabuesfqci0swbrkem",
+        "share": 0.083,
+        "prev_share": 0.12,
+        "stats": {
+          "games": 12,
+          "sacks": 3.0,
+          "ints": 2,
+          "passes_defended": 8,
+          "tackles": 35,
+          "forced_fumbles": 1
+        }
+      },
+      {
+        "rank": 5,
+        "prev_rank": 7,
+        "player_id": "00-0038133",
+        "player": "Boye Mafe",
+        "position": "DE",
+        "team": "CIN",
+        "team_record": "9-4",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fkiu8drhb66rzmqjeg7w",
+        "share": 0.052,
+        "prev_share": 0.03,
+        "stats": {
+          "games": 13,
+          "sacks": 13.5,
+          "ints": 0,
+          "passes_defended": 2,
+          "tackles": 31,
+          "forced_fumbles": 2
+        }
+      },
+      {
+        "rank": 6,
+        "prev_rank": 5,
+        "player_id": "00-0033886",
+        "player": "T.J. Watt",
+        "position": "OLB",
+        "team": "PIT",
+        "team_record": "8-5",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aywegy4gpj1d32vrl67u",
+        "share": 0.037,
+        "prev_share": 0.063,
+        "stats": {
+          "games": 12,
+          "sacks": 8.5,
+          "ints": 1,
+          "passes_defended": 4,
+          "tackles": 22,
+          "forced_fumbles": 1
+        }
+      },
+      {
+        "rank": 7,
+        "prev_rank": 9,
+        "player_id": "00-0041026",
+        "player": "David Bailey",
+        "position": "LB",
+        "team": "NYJ",
+        "team_record": "4-9",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bzanl4jdvmkvsdmsyxwg",
+        "share": 0.033,
+        "prev_share": 0.028,
+        "stats": {
+          "games": 12,
+          "sacks": 12.5,
+          "ints": 0,
+          "passes_defended": 4,
+          "tackles": 36,
+          "forced_fumbles": 6
+        }
+      },
+      {
+        "rank": 8,
+        "prev_rank": 6,
+        "player_id": "00-0035272",
+        "player": "Andrew Van Ginkel",
+        "position": "OLB",
+        "team": "MIN",
+        "team_record": "10-3",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vbpdlib647tcpzz59wyt",
+        "share": 0.03,
+        "prev_share": 0.036,
+        "stats": {
+          "games": 11,
+          "sacks": 10.0,
+          "ints": 1,
+          "passes_defended": 1,
+          "tackles": 18,
+          "forced_fumbles": 3
+        }
+      },
+      {
+        "rank": 9,
+        "prev_rank": 8,
+        "player_id": "00-0035643",
+        "player": "Jeffery Simmons",
+        "position": "DT",
+        "team": "CHI",
+        "team_record": "11-2",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n92xmbsxium0l1wzigk5",
+        "share": 0.028,
+        "prev_share": 0.03,
+        "stats": {
+          "games": 13,
+          "sacks": 10.0,
+          "ints": 0,
+          "passes_defended": 7,
+          "tackles": 35,
+          "forced_fumbles": 2
+        }
+      },
+      {
+        "rank": 10,
+        "prev_rank": 22,
+        "player_id": "00-0041538",
+        "player": "Dillon Thieneman",
+        "position": "SAF",
+        "team": "CHI",
+        "team_record": "11-2",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lkqxlsmgrd6zfnxvwfph",
+        "share": 0.024,
+        "prev_share": 0.006,
+        "stats": {
+          "games": 13,
+          "sacks": 2.5,
+          "ints": 3,
+          "passes_defended": 8,
+          "tackles": 51,
+          "forced_fumbles": 1
+        }
+      }
+    ],
+    "droy": [
+      {
+        "rank": 1,
+        "prev_rank": 1,
+        "player_id": "00-0041026",
+        "player": "David Bailey",
+        "position": "LB",
+        "team": "NYJ",
+        "team_record": "4-9",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bzanl4jdvmkvsdmsyxwg",
+        "share": 0.612,
+        "prev_share": 0.559,
+        "stats": {
+          "games": 12,
+          "sacks": 12.5,
+          "ints": 0,
+          "passes_defended": 4,
+          "tackles": 36,
+          "forced_fumbles": 6
+        }
+      },
+      {
+        "rank": 2,
+        "prev_rank": 2,
+        "player_id": "00-0041509",
+        "player": "Arvell Reese",
+        "position": "LB",
+        "team": "NYG",
+        "team_record": "7-5-1",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tvhqfy34evkal6zpu9to",
+        "share": 0.265,
+        "prev_share": 0.338,
+        "stats": {
+          "games": 13,
+          "sacks": 4.5,
+          "ints": 1,
+          "passes_defended": 6,
+          "tackles": 65,
+          "forced_fumbles": 1
+        }
+      },
+      {
+        "rank": 3,
+        "prev_rank": 3,
+        "player_id": "00-0041028",
+        "player": "Sonny Styles",
+        "position": "LB",
+        "team": "WAS",
+        "team_record": "6-6-1",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxufyrsnbie0gyq9piyf",
+        "share": 0.052,
+        "prev_share": 0.047,
+        "stats": {
+          "games": 13,
+          "sacks": 1.0,
+          "ints": 2,
+          "passes_defended": 8,
+          "tackles": 48,
+          "forced_fumbles": 1
+        }
+      },
+      {
+        "rank": 4,
+        "prev_rank": 6,
+        "player_id": "00-0041538",
+        "player": "Dillon Thieneman",
+        "position": "SAF",
+        "team": "CHI",
+        "team_record": "11-2",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lkqxlsmgrd6zfnxvwfph",
+        "share": 0.023,
+        "prev_share": 0.008,
+        "stats": {
+          "games": 13,
+          "sacks": 2.5,
+          "ints": 3,
+          "passes_defended": 8,
+          "tackles": 51,
+          "forced_fumbles": 1
+        }
+      },
+      {
+        "rank": 5,
+        "prev_rank": 4,
+        "player_id": "00-0041502",
+        "player": "Josiah Trotter",
+        "position": "LB",
+        "team": "TB",
+        "team_record": "5-8",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sqikte2lgczxdun64akq",
+        "share": 0.016,
+        "prev_share": 0.014,
+        "stats": {
+          "games": 12,
+          "sacks": 2.0,
+          "ints": 1,
+          "passes_defended": 5,
+          "tackles": 59,
+          "forced_fumbles": 0
+        }
+      },
+      {
+        "rank": 6,
+        "prev_rank": 5,
+        "player_id": "00-0040865",
+        "player": "Caleb Downs",
+        "position": "SAF",
+        "team": "DAL",
+        "team_record": "5-8",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nkj0yjytmlcbciqjus0w",
+        "share": 0.008,
+        "prev_share": 0.008,
+        "stats": {
+          "games": 13,
+          "sacks": 2.0,
+          "ints": 1,
+          "passes_defended": 4,
+          "tackles": 46,
+          "forced_fumbles": 2
+        }
+      },
+      {
+        "rank": 7,
+        "prev_rank": 7,
+        "player_id": "00-0041522",
+        "player": "Jacob Rodriguez",
+        "position": "LB",
+        "team": "MIA",
+        "team_record": "1-12",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ew3ilkxo5ub3bnzisc2t",
+        "share": 0.006,
+        "prev_share": 0.006,
+        "stats": {
+          "games": 13,
+          "sacks": 2.0,
+          "ints": 3,
+          "passes_defended": 3,
+          "tackles": 56,
+          "forced_fumbles": 1
+        }
+      },
+      {
+        "rank": 8,
+        "prev_rank": 8,
+        "player_id": "00-0041036",
+        "player": "TJ Parker",
+        "position": "LB",
+        "team": "BUF",
+        "team_record": "11-2",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ko8yaipbaeyaneyp7oex",
+        "share": 0.004,
+        "prev_share": 0.004,
+        "stats": {
+          "games": 12,
+          "sacks": 5.0,
+          "ints": 0,
+          "passes_defended": 0,
+          "tackles": 13,
+          "forced_fumbles": 1
+        }
+      },
+      {
+        "rank": 9,
+        "prev_rank": 10,
+        "player_id": "00-0041479",
+        "player": "Anthony Hill Jr.",
+        "position": "LB",
+        "team": "TEN",
+        "team_record": "2-11",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rcozyv4kil96dw8aovh4",
+        "share": 0.003,
+        "prev_share": 0.002,
+        "stats": {
+          "games": 12,
+          "sacks": 1.0,
+          "ints": 0,
+          "passes_defended": 3,
+          "tackles": 58,
+          "forced_fumbles": 1
+        }
+      },
+      {
+        "rank": 10,
+        "prev_rank": 9,
+        "player_id": "00-0041078",
+        "player": "Jaden Dugger",
+        "position": "LB",
+        "team": "SF",
+        "team_record": "12-1",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qgqcvgbjx1yflrlwfltq",
+        "share": 0.002,
+        "prev_share": 0.003,
+        "stats": {
+          "games": 12,
+          "sacks": 1.0,
+          "ints": 1,
+          "passes_defended": 1,
+          "tackles": 33,
+          "forced_fumbles": 0
+        }
+      }
+    ],
+    "cpoy": [
+      {
+        "rank": 1,
+        "prev_rank": 1,
+        "player_id": "00-0036442",
+        "player": "Joe Burrow",
+        "position": "QB",
+        "team": "CIN",
+        "team_record": "9-4",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gnnvcgui1cijybukk2w7",
+        "share": 0.277,
+        "prev_share": 0.267,
+        "stats": {
+          "games": 13,
+          "prev_games": 8,
+          "prod_pct": 100,
+          "prev_prod_pct": 30
+        }
+      },
+      {
+        "rank": 2,
+        "prev_rank": 2,
+        "player_id": "00-0037834",
+        "player": "Brock Purdy",
+        "position": "QB",
+        "team": "SF",
+        "team_record": "12-1",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xs2fyj1sqdgwvt9ihbri",
+        "share": 0.174,
+        "prev_share": 0.158,
+        "stats": {
+          "games": 12,
+          "prev_games": 9,
+          "prod_pct": 97,
+          "prev_prod_pct": 42
+        }
+      },
+      {
+        "rank": 3,
+        "prev_rank": 3,
+        "player_id": "00-0029604",
+        "player": "Kirk Cousins",
+        "position": "QB",
+        "team": "MIN",
+        "team_record": "10-3",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/flrd5rbq2tiqee9qoddi",
+        "share": 0.099,
+        "prev_share": 0.119,
+        "stats": {
+          "games": 14,
+          "prev_games": 10,
+          "prod_pct": 72,
+          "prev_prod_pct": 9
+        }
+      },
+      {
+        "rank": 4,
+        "prev_rank": 4,
+        "player_id": "00-0033537",
+        "player": "Deshaun Watson",
+        "position": "QB",
+        "team": "CLE",
+        "team_record": "8-5",
+        "headshot_url": "https://static.www.nfl.com/image/private/f_auto,q_auto/league/otfs2docj6eahaebo5xn",
+        "share": 0.088,
+        "prev_share": 0.091,
+        "stats": {
+          "games": 10,
+          "prev_games": 0,
+          "prod_pct": 28,
+          "prev_prod_pct": 0
+        }
+      },
+      {
+        "rank": 5,
+        "prev_rank": 15,
+        "player_id": "00-0036555",
+        "player": "Chuba Hubbard",
+        "position": "RB",
+        "team": "CAR",
+        "team_record": "7-6",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rzsvnt0pxsaize2ndhxm",
+        "share": 0.021,
+        "prev_share": 0.008,
+        "stats": {
+          "games": 13,
+          "prev_games": 15,
+          "prod_pct": 96,
+          "prev_prod_pct": 0
+        }
+      },
+      {
+        "rank": 6,
+        "prev_rank": 5,
+        "player_id": "00-0035704",
+        "player": "Drew Lock",
+        "position": "QB",
+        "team": "SEA",
+        "team_record": "8-5",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vdixnkk1uglfpwowalf8",
+        "share": 0.017,
+        "prev_share": 0.015,
+        "stats": {
+          "games": 4,
+          "prev_games": 3,
+          "prod_pct": 3,
+          "prev_prod_pct": 0
+        }
+      },
+      {
+        "rank": 7,
+        "prev_rank": 8,
+        "player_id": "00-0038386",
+        "player": "Jalen Carter",
+        "position": "DT",
+        "team": "PHI",
+        "team_record": "4-9",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lzctlmzr184bc1mix5qs",
+        "share": 0.013,
+        "prev_share": 0.012,
+        "stats": {
+          "games": 13,
+          "prev_games": 12,
+          "prod_pct": 100,
+          "prev_prod_pct": 54
+        }
+      },
+      {
+        "rank": 8,
+        "prev_rank": 7,
+        "player_id": "00-0033873",
+        "player": "Patrick Mahomes",
+        "position": "QB",
+        "team": "KC",
+        "team_record": "9-4",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wdckwtob1lybvkmxnf7p",
+        "share": 0.011,
+        "prev_share": 0.012,
+        "stats": {
+          "games": 13,
+          "prev_games": 14,
+          "prod_pct": 76,
+          "prev_prod_pct": 76
+        }
+      },
+      {
+        "rank": 9,
+        "prev_rank": 18,
+        "player_id": "00-0034857",
+        "player": "Josh Allen",
+        "position": "QB",
+        "team": "BUF",
+        "team_record": "11-2",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ynrhq9iv30ysjpwmrfdv",
+        "share": 0.011,
+        "prev_share": 0.007,
+        "stats": {
+          "games": 13,
+          "prev_games": 16,
+          "prod_pct": 90,
+          "prev_prod_pct": 94
+        }
+      },
+      {
+        "rank": 10,
+        "prev_rank": 9,
+        "player_id": "00-0038476",
+        "player": "Tommy DeVito",
+        "position": "QB",
+        "team": "NE",
+        "team_record": "7-6",
+        "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kpw2uxlkjkqxd7ksychq",
+        "share": 0.01,
+        "prev_share": 0.012,
+        "stats": {
+          "games": 6,
+          "prev_games": 0,
+          "prod_pct": 0,
+          "prev_prod_pct": 0
+        }
+      }
+    ],
+    "coty": [
+      {
+        "rank": 1,
+        "prev_rank": 2,
+        "player_id": "HC:Kyle Shanahan",
+        "player": "Kyle Shanahan",
+        "position": "HC",
+        "team": "SF",
+        "team_record": "12-1",
+        "headshot_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Kyle_Shanahan_%28tight_crop%29.jpg/500px-Kyle_Shanahan_%28tight_crop%29.jpg",
+        "share": 0.185,
+        "prev_share": 0.157,
+        "stats": {
+          "games": 13,
+          "prev_record": "12-5",
+          "prev_wins": 12,
+          "win_pct_change": 0.217,
+          "point_diff": 138,
+          "conf_rank": 1
+        },
+        "headshot_credit": "AlexanderJonesi, CC BY-SA 2.0",
+        "headshot_page": "https://en.wikipedia.org/wiki/Kyle_Shanahan"
+      },
+      {
+        "rank": 2,
+        "prev_rank": 4,
+        "player_id": "HC:Joe Brady",
+        "player": "Joe Brady",
+        "position": "HC",
+        "team": "BUF",
+        "team_record": "11-2",
+        "headshot_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Joe_Brady_%28cropped%29.png/500px-Joe_Brady_%28cropped%29.png",
+        "share": 0.171,
+        "prev_share": 0.136,
+        "stats": {
+          "games": 13,
+          "prev_record": "12-5",
+          "prev_wins": 12,
+          "win_pct_change": 0.14,
+          "point_diff": 109,
+          "conf_rank": 1
+        },
+        "headshot_credit": "WGRZ-TV, CC BY 4.0",
+        "headshot_page": "https://en.wikipedia.org/wiki/Joe_Brady"
+      },
+      {
+        "rank": 3,
+        "prev_rank": 6,
+        "player_id": "HC:Zac Taylor",
+        "player": "Zac Taylor",
+        "position": "HC",
+        "team": "CIN",
+        "team_record": "9-4",
+        "headshot_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Zac_Taylor_2019.jpg/500px-Zac_Taylor_2019.jpg",
+        "share": 0.109,
+        "prev_share": 0.058,
+        "stats": {
+          "games": 13,
+          "prev_record": "6-11",
+          "prev_wins": 6,
+          "win_pct_change": 0.339,
+          "point_diff": 86,
+          "conf_rank": 3
+        },
+        "headshot_credit": "Erik Drost, CC BY 2.0",
+        "headshot_page": "https://en.wikipedia.org/wiki/Zac_Taylor"
+      },
+      {
+        "rank": 4,
+        "prev_rank": 1,
+        "player_id": "HC:Andy Reid",
+        "player": "Andy Reid",
+        "position": "HC",
+        "team": "KC",
+        "team_record": "9-4",
+        "headshot_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Andy_Reid_%28Kansas_City_Chiefs_at_Washington_Football_Team%2C_October_17%2C_2021%29_%28cropped%29.jpg/500px-Andy_Reid_%28Kansas_City_Chiefs_at_Washington_Football_Team%2C_October_17%2C_2021%29_%28cropped%29.jpg",
+        "share": 0.109,
+        "prev_share": 0.239,
+        "stats": {
+          "games": 13,
+          "prev_record": "6-11",
+          "prev_wins": 6,
+          "win_pct_change": 0.339,
+          "point_diff": 102,
+          "conf_rank": 3
+        },
+        "headshot_credit": "All-Pro Reels, CC BY-SA 2.0",
+        "headshot_page": "https://en.wikipedia.org/wiki/Andy_Reid"
+      },
+      {
+        "rank": 5,
+        "prev_rank": 5,
+        "player_id": "HC:Ben Johnson",
+        "player": "Ben Johnson",
+        "position": "HC",
+        "team": "CHI",
+        "team_record": "11-2",
+        "headshot_url": null,
+        "share": 0.094,
+        "prev_share": 0.075,
+        "stats": {
+          "games": 13,
+          "prev_record": "11-6",
+          "prev_wins": 11,
+          "win_pct_change": 0.199,
+          "point_diff": 93,
+          "conf_rank": 2
+        }
+      },
+      {
+        "rank": 6,
+        "prev_rank": 7,
+        "player_id": "HC:Kevin O'Connell",
+        "player": "Kevin O'Connell",
+        "position": "HC",
+        "team": "MIN",
+        "team_record": "10-3",
+        "headshot_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Kevin_O%27Connell_2019_%28cropped%29.jpg/500px-Kevin_O%27Connell_2019_%28cropped%29.jpg",
+        "share": 0.073,
+        "prev_share": 0.054,
+        "stats": {
+          "games": 13,
+          "prev_record": "9-8",
+          "prev_wins": 9,
+          "win_pct_change": 0.24,
+          "point_diff": 53,
+          "conf_rank": 3
+        },
+        "headshot_credit": "All-Pro Reels, CC BY-SA 2.0",
+        "headshot_page": "https://en.wikipedia.org/wiki/Kevin_O%27Connell"
+      },
+      {
+        "rank": 7,
+        "prev_rank": 8,
+        "player_id": "HC:Dan Campbell",
+        "player": "Dan Campbell",
+        "position": "HC",
+        "team": "DET",
+        "team_record": "10-3",
+        "headshot_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Rivera-Campbell-shake_%28cropped%29.jpg/500px-Rivera-Campbell-shake_%28cropped%29.jpg",
+        "share": 0.073,
+        "prev_share": 0.054,
+        "stats": {
+          "games": 13,
+          "prev_record": "9-8",
+          "prev_wins": 9,
+          "win_pct_change": 0.24,
+          "point_diff": 79,
+          "conf_rank": 3
+        },
+        "headshot_credit": "All-Pro Reels, CC BY-SA 2.0",
+        "headshot_page": "https://en.wikipedia.org/wiki/Dan_Campbell"
+      },
+      {
+        "rank": 8,
+        "prev_rank": 9,
+        "player_id": "HC:Todd Monken",
+        "player": "Todd Monken",
+        "position": "HC",
+        "team": "CLE",
+        "team_record": "8-5",
+        "headshot_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Todd_Monken_%28cropped%29.jpg/500px-Todd_Monken_%28cropped%29.jpg",
+        "share": 0.07,
+        "prev_share": 0.035,
+        "stats": {
+          "games": 13,
+          "prev_record": "5-12",
+          "prev_wins": 5,
+          "win_pct_change": 0.321,
+          "point_diff": -4,
+          "conf_rank": 6
+        },
+        "headshot_credit": "Erik Drost, CC BY 4.0",
+        "headshot_page": "https://en.wikipedia.org/wiki/Todd_Monken"
+      },
+      {
+        "rank": 9,
+        "prev_rank": 3,
+        "player_id": "HC:John Harbaugh",
+        "player": "John Harbaugh",
+        "position": "HC",
+        "team": "NYG",
+        "team_record": "7-5-1",
+        "headshot_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/John_Harbaugh_%2852093585046%29_%28cropped%29.jpg/500px-John_Harbaugh_%2852093585046%29_%28cropped%29.jpg",
+        "share": 0.07,
+        "prev_share": 0.139,
+        "stats": {
+          "games": 13,
+          "prev_record": "4-13",
+          "prev_wins": 4,
+          "win_pct_change": 0.342,
+          "point_diff": -22,
+          "conf_rank": 6
+        },
+        "headshot_credit": "Maryland GovPics, CC BY 2.0",
+        "headshot_page": "https://en.wikipedia.org/wiki/John_Harbaugh"
+      },
+      {
+        "rank": 10,
+        "prev_rank": 11,
+        "player_id": "HC:Sean Payton",
+        "player": "Sean Payton",
+        "position": "HC",
+        "team": "DEN",
+        "team_record": "10-3",
+        "headshot_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Sean_Payton_2021.jpg/500px-Sean_Payton_2021.jpg",
+        "share": 0.012,
+        "prev_share": 0.009,
+        "stats": {
+          "games": 13,
+          "prev_record": "14-3",
+          "prev_wins": 14,
+          "win_pct_change": -0.054,
+          "point_diff": 37,
+          "conf_rank": 2
+        },
+        "headshot_credit": "All-Pro Reels, CC BY-SA 2.0",
+        "headshot_page": "https://en.wikipedia.org/wiki/Sean_Payton"
+      }
+    ]
+  }
+}

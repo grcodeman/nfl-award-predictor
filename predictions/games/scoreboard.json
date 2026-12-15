@@ -1,6 +1,6 @@
 {
   "kind": "live",
-  "updated_at": "2026-12-08T22:06:25Z",
+  "updated_at": "2026-12-15T07:59:24Z",
   "champion": {
     "model": "games-elo",
     "version": 1
@@ -13,35 +13,40 @@
           "week": 13,
           "label": "Week 13",
           "complete": true
+        },
+        {
+          "week": 14,
+          "label": "Week 14",
+          "complete": true
         }
       ],
       "totals": [
         {
           "scorer": "games-elo",
           "version": 1,
-          "games": 14,
-          "correct": 9.0,
-          "log_loss": 0.5902,
-          "brier": 0.2038,
-          "margin_error": 9.19
+          "games": 29,
+          "correct": 19.0,
+          "log_loss": 0.5614,
+          "brier": 0.1909,
+          "margin_error": 9.86
         },
         {
           "scorer": "closing",
           "version": null,
-          "games": 14,
-          "correct": 8.0,
-          "log_loss": 0.6406,
-          "brier": 0.2268,
-          "margin_error": 9.5
+          "games": 29,
+          "correct": 18.0,
+          "log_loss": 0.5977,
+          "brier": 0.2071,
+          "margin_error": 10.07
         },
         {
           "scorer": "market",
           "version": null,
-          "games": 14,
-          "correct": 9.0,
-          "log_loss": 0.6353,
-          "brier": 0.2234,
-          "margin_error": 9.32
+          "games": 29,
+          "correct": 19.0,
+          "log_loss": 0.5954,
+          "brier": 0.2052,
+          "margin_error": 9.89
         }
       ],
       "by_week": {
@@ -72,6 +77,35 @@
             "log_loss": 0.6406,
             "brier": 0.2268,
             "margin_error": 9.5
+          }
+        ],
+        "14": [
+          {
+            "scorer": "games-elo",
+            "version": 1,
+            "games": 15,
+            "correct": 10.0,
+            "log_loss": 0.5346,
+            "brier": 0.1789,
+            "margin_error": 10.48
+          },
+          {
+            "scorer": "market",
+            "version": null,
+            "games": 15,
+            "correct": 10.0,
+            "log_loss": 0.5582,
+            "brier": 0.1882,
+            "margin_error": 10.43
+          },
+          {
+            "scorer": "closing",
+            "version": null,
+            "games": 15,
+            "correct": 10.0,
+            "log_loss": 0.5577,
+            "brier": 0.1887,
+            "margin_error": 10.6
           }
         ]
       }
