@@ -1,0 +1,128 @@
+{
+  "season": 2026,
+  "week": 15,
+  "label": "Week 15",
+  "graded_at": "2026-12-21T19:58:09Z",
+  "complete": false,
+  "games": [
+    {
+      "game_id": "2026_15_SF_LAC",
+      "away_score": 31,
+      "home_score": 21,
+      "closing_spread": -9.5
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "away_score": 25,
+      "home_score": 17,
+      "closing_spread": -11.5
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "away_score": 28,
+      "home_score": 34,
+      "closing_spread": 3.0
+    },
+    {
+      "game_id": "2026_15_ATL_WAS",
+      "away_score": 22,
+      "home_score": 21,
+      "closing_spread": 5.5
+    },
+    {
+      "game_id": "2026_15_BAL_PIT",
+      "away_score": 13,
+      "home_score": 13,
+      "closing_spread": 2.5
+    },
+    {
+      "game_id": "2026_15_CIN_CAR",
+      "away_score": 20,
+      "home_score": 45,
+      "closing_spread": -3.5
+    },
+    {
+      "game_id": "2026_15_CLE_NYG",
+      "away_score": 13,
+      "home_score": 21,
+      "closing_spread": 2.5
+    },
+    {
+      "game_id": "2026_15_IND_TEN",
+      "away_score": 14,
+      "home_score": 20,
+      "closing_spread": 1.5
+    },
+    {
+      "game_id": "2026_15_JAX_HOU",
+      "away_score": 16,
+      "home_score": 10,
+      "closing_spread": 3.5
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "away_score": 7,
+      "home_score": 28,
+      "closing_spread": 13.5
+    },
+    {
+      "game_id": "2026_15_NO_TB",
+      "away_score": 32,
+      "home_score": 20,
+      "closing_spread": 6.5
+    },
+    {
+      "game_id": "2026_15_NYJ_ARI",
+      "away_score": 35,
+      "home_score": 14,
+      "closing_spread": -4.5
+    },
+    {
+      "game_id": "2026_15_DAL_LA",
+      "away_score": 23,
+      "home_score": 30,
+      "closing_spread": 4.5
+    },
+    {
+      "game_id": "2026_15_DEN_LV",
+      "away_score": 31,
+      "home_score": 30,
+      "closing_spread": -6.5
+    },
+    {
+      "game_id": "2026_15_DET_MIN",
+      "away_score": 27,
+      "home_score": 24,
+      "closing_spread": 3.5
+    }
+  ],
+  "scores": [
+    {
+      "scorer": "games-elo",
+      "version": 1,
+      "games": 14,
+      "correct": 8.0,
+      "log_loss": 0.6062,
+      "brier": 0.2126,
+      "margin_error": 8.46
+    },
+    {
+      "scorer": "market",
+      "version": null,
+      "games": 14,
+      "correct": 9.0,
+      "log_loss": 0.6131,
+      "brier": 0.2153,
+      "margin_error": 8.57
+    },
+    {
+      "scorer": "closing",
+      "version": null,
+      "games": 14,
+      "correct": 9.0,
+      "log_loss": 0.6185,
+      "brier": 0.2174,
+      "margin_error": 8.46
+    }
+  ]
+}
