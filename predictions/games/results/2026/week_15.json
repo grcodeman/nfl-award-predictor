@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 15,
   "label": "Week 15",
-  "graded_at": "2026-12-21T19:58:09Z",
-  "complete": false,
+  "graded_at": "2026-12-22T17:43:07Z",
+  "complete": true,
   "games": [
     {
       "game_id": "2026_15_SF_LAC",
@@ -94,35 +94,41 @@
       "away_score": 27,
       "home_score": 24,
       "closing_spread": 3.5
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "away_score": 23,
+      "home_score": 20,
+      "closing_spread": 10.5
     }
   ],
   "scores": [
     {
       "scorer": "games-elo",
       "version": 1,
-      "games": 14,
+      "games": 15,
       "correct": 8.0,
-      "log_loss": 0.6062,
-      "brier": 0.2126,
-      "margin_error": 8.46
+      "log_loss": 0.6316,
+      "brier": 0.2246,
+      "margin_error": 8.34
     },
     {
       "scorer": "market",
       "version": null,
-      "games": 14,
+      "games": 15,
       "correct": 9.0,
-      "log_loss": 0.6131,
-      "brier": 0.2153,
-      "margin_error": 8.57
+      "log_loss": 0.6736,
+      "brier": 0.2417,
+      "margin_error": 8.9
     },
     {
       "scorer": "closing",
       "version": null,
-      "games": 14,
+      "games": 15,
       "correct": 9.0,
-      "log_loss": 0.6185,
-      "brier": 0.2174,
-      "margin_error": 8.46
+      "log_loss": 0.6787,
+      "brier": 0.2437,
+      "margin_error": 8.8
     }
   ]
 }
