@@ -1,0 +1,352 @@
+{
+  "kind": "live",
+  "season": 2026,
+  "week": 17,
+  "label": "Week 17",
+  "written_at": "2026-12-29T18:18:59Z",
+  "first_kickoff": "2027-01-01T01:15:00Z",
+  "champion": {
+    "model": "games-elo",
+    "version": 1
+  },
+  "games": [
+    {
+      "game_id": "2026_17_BAL_CIN",
+      "kickoff": "2027-01-01T01:15:00Z",
+      "away": "BAL",
+      "home": "CIN",
+      "neutral": false,
+      "market_spread": 8.5,
+      "away_qb": "Jacoby Brissett",
+      "home_qb": "Joe Burrow"
+    },
+    {
+      "game_id": "2026_17_WAS_JAX",
+      "kickoff": "2027-01-02T21:30:00Z",
+      "away": "WAS",
+      "home": "JAX",
+      "neutral": false,
+      "market_spread": 6.5,
+      "away_qb": "Jayden Daniels",
+      "home_qb": "Trevor Lawrence"
+    },
+    {
+      "game_id": "2026_17_KC_LAC",
+      "kickoff": "2027-01-03T01:00:00Z",
+      "away": "KC",
+      "home": "LAC",
+      "neutral": false,
+      "market_spread": -7.5,
+      "away_qb": "Patrick Mahomes",
+      "home_qb": "Justin Herbert"
+    },
+    {
+      "game_id": "2026_17_BUF_MIA",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "away": "BUF",
+      "home": "MIA",
+      "neutral": false,
+      "market_spread": -16.5,
+      "away_qb": "Josh Allen",
+      "home_qb": "Kyle McCord"
+    },
+    {
+      "game_id": "2026_17_IND_CLE",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "away": "IND",
+      "home": "CLE",
+      "neutral": false,
+      "market_spread": 4.5,
+      "away_qb": "Anthony Richardson",
+      "home_qb": "Shedeur Sanders"
+    },
+    {
+      "game_id": "2026_17_LA_TB",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "away": "LA",
+      "home": "TB",
+      "neutral": false,
+      "market_spread": -3.5,
+      "away_qb": "Matthew Stafford",
+      "home_qb": "Baker Mayfield"
+    },
+    {
+      "game_id": "2026_17_MIN_NYJ",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "away": "MIN",
+      "home": "NYJ",
+      "neutral": false,
+      "market_spread": -4.5,
+      "away_qb": "Kirk Cousins",
+      "home_qb": "Geno Smith"
+    },
+    {
+      "game_id": "2026_17_NO_ATL",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "away": "NO",
+      "home": "ATL",
+      "neutral": false,
+      "market_spread": -3.0,
+      "away_qb": "Spencer Rattler",
+      "home_qb": "Daniel Jones"
+    },
+    {
+      "game_id": "2026_17_NYG_DAL",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "away": "NYG",
+      "home": "DAL",
+      "neutral": false,
+      "market_spread": 3.5,
+      "away_qb": "J.J. McCarthy",
+      "home_qb": "Dak Prescott"
+    },
+    {
+      "game_id": "2026_17_PIT_TEN",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "away": "PIT",
+      "home": "TEN",
+      "neutral": false,
+      "market_spread": -1.5,
+      "away_qb": "Will Howard",
+      "home_qb": "Cam Ward"
+    },
+    {
+      "game_id": "2026_17_SEA_CAR",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "away": "SEA",
+      "home": "CAR",
+      "neutral": false,
+      "market_spread": -3.0,
+      "away_qb": "Sam Darnold",
+      "home_qb": "Bryce Young"
+    },
+    {
+      "game_id": "2026_17_LV_ARI",
+      "kickoff": "2027-01-03T21:05:00Z",
+      "away": "LV",
+      "home": "ARI",
+      "neutral": false,
+      "market_spread": -5.5,
+      "away_qb": "Fernando Mendoza",
+      "home_qb": "Kedon Slovis"
+    },
+    {
+      "game_id": "2026_17_DET_CHI",
+      "kickoff": "2027-01-03T21:25:00Z",
+      "away": "DET",
+      "home": "CHI",
+      "neutral": false,
+      "market_spread": 4.5,
+      "away_qb": "Jared Goff",
+      "home_qb": "Caleb Williams"
+    },
+    {
+      "game_id": "2026_17_PHI_SF",
+      "kickoff": "2027-01-03T21:25:00Z",
+      "away": "PHI",
+      "home": "SF",
+      "neutral": false,
+      "market_spread": 16.5,
+      "away_qb": "Joe Milton III",
+      "home_qb": "Brock Purdy"
+    },
+    {
+      "game_id": "2026_17_DEN_NE",
+      "kickoff": "2027-01-04T01:20:00Z",
+      "away": "DEN",
+      "home": "NE",
+      "neutral": false,
+      "market_spread": -3.0,
+      "away_qb": "Bo Nix",
+      "home_qb": "Tommy DeVito"
+    },
+    {
+      "game_id": "2026_17_HOU_GB",
+      "kickoff": "2027-01-05T01:15:00Z",
+      "away": "HOU",
+      "home": "GB",
+      "neutral": false,
+      "market_spread": 3.5,
+      "away_qb": "C.J. Stroud",
+      "home_qb": "Jordan Love"
+    }
+  ],
+  "picks": [
+    {
+      "game_id": "2026_17_BAL_CIN",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.7464,
+      "home_margin": 7.5,
+      "inputs": {
+        "home_elo": 1571,
+        "away_elo": 1438
+      }
+    },
+    {
+      "game_id": "2026_17_WAS_JAX",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.7755,
+      "home_margin": 8.6,
+      "inputs": {
+        "home_elo": 1650,
+        "away_elo": 1489
+      }
+    },
+    {
+      "game_id": "2026_17_KC_LAC",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.2785,
+      "home_margin": -6.6,
+      "inputs": {
+        "home_elo": 1383,
+        "away_elo": 1604
+      }
+    },
+    {
+      "game_id": "2026_17_BUF_MIA",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.1033,
+      "home_margin": -15.0,
+      "inputs": {
+        "home_elo": 1292,
+        "away_elo": 1723
+      }
+    },
+    {
+      "game_id": "2026_17_IND_CLE",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.7067,
+      "home_margin": 6.1,
+      "inputs": {
+        "home_elo": 1468,
+        "away_elo": 1370
+      }
+    },
+    {
+      "game_id": "2026_17_LA_TB",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.4016,
+      "home_margin": -2.8,
+      "inputs": {
+        "home_elo": 1454,
+        "away_elo": 1578
+      }
+    },
+    {
+      "game_id": "2026_17_MIN_NYJ",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.4355,
+      "home_margin": -1.8,
+      "inputs": {
+        "home_elo": 1464,
+        "away_elo": 1564
+      }
+    },
+    {
+      "game_id": "2026_17_NO_ATL",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.4963,
+      "home_margin": -0.1,
+      "inputs": {
+        "home_elo": 1359,
+        "away_elo": 1417
+      }
+    },
+    {
+      "game_id": "2026_17_NYG_DAL",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.4859,
+      "home_margin": -0.4,
+      "inputs": {
+        "home_elo": 1424,
+        "away_elo": 1489
+      }
+    },
+    {
+      "game_id": "2026_17_PIT_TEN",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.3137,
+      "home_margin": -5.4,
+      "inputs": {
+        "home_elo": 1329,
+        "away_elo": 1520
+      }
+    },
+    {
+      "game_id": "2026_17_SEA_CAR",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.4268,
+      "home_margin": -2.0,
+      "inputs": {
+        "home_elo": 1560,
+        "away_elo": 1667
+      }
+    },
+    {
+      "game_id": "2026_17_LV_ARI",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.4569,
+      "home_margin": -1.2,
+      "inputs": {
+        "home_elo": 1298,
+        "away_elo": 1383
+      }
+    },
+    {
+      "game_id": "2026_17_DET_CHI",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.6017,
+      "home_margin": 2.9,
+      "inputs": {
+        "home_elo": 1665,
+        "away_elo": 1648
+      }
+    },
+    {
+      "game_id": "2026_17_PHI_SF",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.9068,
+      "home_margin": 15.8,
+      "inputs": {
+        "home_elo": 1683,
+        "away_elo": 1342
+      }
+    },
+    {
+      "game_id": "2026_17_DEN_NE",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.4662,
+      "home_margin": -0.9,
+      "inputs": {
+        "home_elo": 1524,
+        "away_elo": 1603
+      }
+    },
+    {
+      "game_id": "2026_17_HOU_GB",
+      "model": "games-elo",
+      "version": 1,
+      "home_win_prob": 0.6164,
+      "home_margin": 3.3,
+      "inputs": {
+        "home_elo": 1534,
+        "away_elo": 1507
+      }
+    }
+  ]
+}

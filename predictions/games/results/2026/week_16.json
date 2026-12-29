@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 16,
   "label": "Week 16",
-  "graded_at": "2026-12-28T21:11:33Z",
-  "complete": false,
+  "graded_at": "2026-12-29T18:18:59Z",
+  "complete": true,
   "games": [
     {
       "game_id": "2026_16_HOU_PHI",
@@ -94,35 +94,41 @@
       "away_score": 30,
       "home_score": 24,
       "closing_spread": -3.0
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "away_score": 10,
+      "home_score": 17,
+      "closing_spread": 7.0
     }
   ],
   "scores": [
     {
       "scorer": "games-elo",
       "version": 1,
-      "games": 15,
-      "correct": 9.0,
-      "log_loss": 0.6612,
-      "brier": 0.2334,
-      "margin_error": 9.96
+      "games": 16,
+      "correct": 10.0,
+      "log_loss": 0.6374,
+      "brier": 0.2226,
+      "margin_error": 9.39
     },
     {
       "scorer": "market",
       "version": null,
-      "games": 15,
-      "correct": 13.0,
-      "log_loss": 0.5635,
-      "brier": 0.1863,
-      "margin_error": 8.57
+      "games": 16,
+      "correct": 14.0,
+      "log_loss": 0.5532,
+      "brier": 0.1814,
+      "margin_error": 8.09
     },
     {
       "scorer": "closing",
       "version": null,
-      "games": 15,
-      "correct": 13.0,
-      "log_loss": 0.5481,
-      "brier": 0.1793,
-      "margin_error": 8.17
+      "games": 16,
+      "correct": 14.0,
+      "log_loss": 0.5363,
+      "brier": 0.1738,
+      "margin_error": 7.66
     }
   ]
 }
